@@ -27,6 +27,30 @@ This platform supports three distinct user roles — **Customer**, **Service Pro
 - 🔄 **Full booking lifecycle** — pending → accepted/rejected → completed/cancelled
 - ✏️ **Provider service editing**, with automatic re-approval requirement on changes
 
+## Booking Workflow
+
+The application provides a structured booking workflow that connects customers with service providers.
+
+### Booking Process
+
+1. Customers browse available and approved services.
+2. Customers select a service and choose a date and time slot.
+3. The system checks for booking conflicts to prevent a provider from being double-booked.
+4. The booking is created with a pending status.
+5. Service providers can accept or reject incoming bookings.
+6. Accepted bookings can be marked as completed after the service is delivered.
+
+### Booking Statuses
+
+| Status | Description |
+|---|---|
+| Pending | The booking is waiting for the provider's response. |
+| Accepted | The provider has accepted the booking. |
+| Rejected | The provider has rejected the booking. |
+| Completed | The service has been completed. |
+| Cancelled | The booking has been cancelled. |
+
+Customers can track their bookings, while providers can manage incoming booking requests through their respective dashboards.
 ## Tech Stack
 
 **Frontend:** React, React Context API, Axios, CSS
